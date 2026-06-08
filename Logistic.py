@@ -45,7 +45,6 @@ print("="*40)
 print("\n--- SAMPLE INPUT (New House Data) ---")
 sample_input = X_test.head(3).copy()
 print(sample_input.to_string(index=False))
-
 print("\n--- SAMPLE OUTPUT (Predicted vs Actual Prices) ---")
 sample_results = pd.DataFrame({
     'Predicted_Price': y_pred[:3],
